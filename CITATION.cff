@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use pstd-elastic, please cite the software and the k-Wave elastic model it implements."
+title: "pstd-elastic: GPU elastic wave simulation with the k-Wave pseudospectral scheme"
+version: 0.1.0
+date-released: 2026-12-12
+license: LGPL-3.0-or-later
+repository-code: "https://github.com/pradosh-dash/pstd-elastic"
+authors:
+  - family-names: Dash
+    given-names: Pradosh P.
+    affiliation: "George W. Woodruff School of Mechanical Engineering, Georgia Institute of Technology"
+references:
+  - type: conference-paper
+    title: "Modelling elastic wave propagation using the k-Wave MATLAB Toolbox"
+    authors:
+      - family-names: Treeby
+        given-names: Bradley E.
+      - family-names: Jaros
+        given-names: Jiri
+      - family-names: Rohrbach
+        given-names: Daniel
+      - family-names: Cox
+        given-names: B. T.
+    collection-title: "2014 IEEE International Ultrasonics Symposium"
+    year: 2014
+    start: 146
+    end: 149
+    doi: "10.1109/ULTSYM.2014.0037"
