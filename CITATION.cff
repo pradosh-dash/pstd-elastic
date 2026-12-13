@@ -7,6 +7,7 @@ abstract: >-
   (pstdElastic2D and pstdElastic3D) for NVIDIA GPUs, Apple silicon and CPUs. It reproduces k-Wave's
   output to single-precision round-off.
 version: 0.1.0
+doi: 10.5281/zenodo.25148638
 date-released: 2026-12-13
 license: LGPL-3.0-or-later
 repository-code: "https://github.com/pradosh-dash/pstd-elastic"
@@ -28,6 +29,9 @@ preferred-citation:
   type: software
   title: "pstd-elastic: GPU elastic wave simulation with the k-Wave pseudospectral scheme"
   version: 0.1.0
+  doi: 10.5281/zenodo.25148638
+  publisher:
+    name: Zenodo
   year: 2026
   url: "https://github.com/pradosh-dash/pstd-elastic"
   authors:

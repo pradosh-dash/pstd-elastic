@@ -9,6 +9,7 @@
 [![tests](https://github.com/pradosh-dash/pstd-elastic/actions/workflows/tests.yml/badge.svg)](https://github.com/pradosh-dash/pstd-elastic/actions/workflows/tests.yml)
 [![License: LGPL v3](https://img.shields.io/badge/License-LGPL_v3-blue.svg)](COPYING.LESSER)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+[![DOI](https://zenodo.org/badge/github/1494795043.svg)](https://doi.org/10.5281/zenodo.25148637)
 
 `pstd-elastic` simulates compressional and shear waves in heterogeneous solids and fluids on NVIDIA GPUs
 (CUDA), Apple silicon (MPS) or the CPU. It implements the numerical model of the
@@ -173,7 +174,7 @@ To regenerate the references, install MATLAB and k-Wave 1.3 and run
 If you use `pstd-elastic` in your work, please cite it:
 
 > P. P. Dash, *pstd-elastic: GPU elastic wave simulation with the k-Wave pseudospectral scheme*,
-> version 0.1.0, 2026. https://github.com/pradosh-dash/pstd-elastic
+> version 0.1.0, Zenodo, 2026. https://doi.org/10.5281/zenodo.25148638
 
 ```bibtex
 @software{Dash_pstd_elastic,
@@ -181,7 +182,9 @@ If you use `pstd-elastic` in your work, please cite it:
   title   = {{pstd-elastic}: {GPU} elastic wave simulation with the {k-Wave} pseudospectral scheme},
   version = {0.1.0},
   year    = {2026},
-  url     = {https://github.com/pradosh-dash/pstd-elastic}
+  publisher = {Zenodo},
+  doi     = {10.5281/zenodo.25148638},
+  url     = {https://doi.org/10.5281/zenodo.25148638}
 }
 ```
 
