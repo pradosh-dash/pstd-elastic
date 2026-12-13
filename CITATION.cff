@@ -1,14 +1,37 @@
 cff-version: 1.2.0
-message: "If you use pstd-elastic, please cite the software and the k-Wave elastic model it implements."
+message: "If you use pstd-elastic in your work, please cite it as below."
+type: software
 title: "pstd-elastic: GPU elastic wave simulation with the k-Wave pseudospectral scheme"
+abstract: >-
+  pstd-elastic is a PyTorch implementation of the pseudospectral elastic wave model of k-Wave
+  (pstdElastic2D and pstdElastic3D) for NVIDIA GPUs, Apple silicon and CPUs. It reproduces k-Wave's
+  output to single-precision round-off.
 version: 0.1.0
-date-released: 2026-12-12
+date-released: 2026-12-13
 license: LGPL-3.0-or-later
 repository-code: "https://github.com/pradosh-dash/pstd-elastic"
+url: "https://github.com/pradosh-dash/pstd-elastic"
+keywords:
+  - ultrasound
+  - elastic waves
+  - shear waves
+  - k-Wave
+  - pseudospectral
+  - GPU
+  - PyTorch
 authors:
   - family-names: Dash
     given-names: Pradosh P.
     affiliation: "George W. Woodruff School of Mechanical Engineering, Georgia Institute of Technology"
+preferred-citation:
+  type: software
+  title: "pstd-elastic: GPU elastic wave simulation with the k-Wave pseudospectral scheme"
+  version: 0.1.0
+  year: 2026
+  url: "https://github.com/pradosh-dash/pstd-elastic"
+  authors:
+    - family-names: Dash
+      given-names: Pradosh P.
 references:
   - type: conference-paper
     title: "Modelling elastic wave propagation using the k-Wave MATLAB Toolbox"

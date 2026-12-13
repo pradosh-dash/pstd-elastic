@@ -170,11 +170,26 @@ To regenerate the references, install MATLAB and k-Wave 1.3 and run
 
 ## Citing
 
-If you use `pstd-elastic`, please cite the software (see [CITATION.cff](CITATION.cff)) and the k-Wave elastic
-model:
+If you use `pstd-elastic` in your work, please cite it:
+
+> P. P. Dash, *pstd-elastic: GPU elastic wave simulation with the k-Wave pseudospectral scheme*,
+> version 0.1.0, 2026. https://github.com/pradosh-dash/pstd-elastic
+
+```bibtex
+@software{Dash_pstd_elastic,
+  author  = {Dash, Pradosh P.},
+  title   = {{pstd-elastic}: {GPU} elastic wave simulation with the {k-Wave} pseudospectral scheme},
+  version = {0.1.0},
+  year    = {2026},
+  url     = {https://github.com/pradosh-dash/pstd-elastic}
+}
+```
+
+GitHub's **Cite this repository** button (from [CITATION.cff](CITATION.cff)) gives the same entry in other
+formats. Because `pstd-elastic` implements the k-Wave elastic model, please also cite:
 
 > B. E. Treeby, J. Jaros, D. Rohrbach and B. T. Cox, "Modelling elastic wave propagation using the k-Wave
-> MATLAB Toolbox," *IEEE International Ultrasonics Symposium*, 146–149, 2014.
+> MATLAB Toolbox," *IEEE International Ultrasonics Symposium*, 146–149, 2014. doi:10.1109/ULTSYM.2014.0037
 
 ## License and acknowledgement
 
