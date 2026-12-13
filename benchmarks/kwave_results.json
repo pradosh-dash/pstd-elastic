@@ -1,0 +1,37 @@
+[
+ {
+  "n": 40,
+  "grid_points_with_pml": 262144,
+  "s_per_step": 0.020648265833333332,
+  "device": "cpu",
+  "label": "k-Wave MATLAB (CPU)"
+ },
+ {
+  "n": 104,
+  "grid_points_with_pml": 2097152.0,
+  "s_per_step": 0.07497903916666666,
+  "device": "cpu",
+  "label": "k-Wave MATLAB (CPU)"
+ },
+ {
+  "n": 136,
+  "grid_points_with_pml": 4251528.0,
+  "s_per_step": 0.13834013875,
+  "device": "cpu",
+  "label": "k-Wave MATLAB (CPU)"
+ },
+ {
+  "n": 168,
+  "grid_points_with_pml": 7077888.0,
+  "s_per_step": 0.25868652541666665,
+  "device": "cpu",
+  "label": "k-Wave MATLAB (CPU)"
+ },
+ {
+  "n": 200,
+  "grid_points_with_pml": 16777216.0,
+  "s_per_step": 0.5948837262500001,
+  "device": "cpu",
+  "label": "k-Wave MATLAB (CPU)"
+ }
+]

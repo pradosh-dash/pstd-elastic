@@ -1,0 +1,138 @@
+[
+ {
+  "n": 40,
+  "grid_points_with_pml": 262144,
+  "s_per_step": 0.006755614280700683,
+  "device": "mps",
+  "label": "Apple M4 Pro GPU (MPS)",
+  "peak_memory_gib": null
+ },
+ {
+  "n": 104,
+  "grid_points_with_pml": 2097152,
+  "s_per_step": 0.06270603895187378,
+  "device": "mps",
+  "label": "Apple M4 Pro GPU (MPS)",
+  "peak_memory_gib": null
+ },
+ {
+  "n": 120,
+  "grid_points_with_pml": 2985984,
+  "s_per_step": 0.07828177690505982,
+  "device": "mps",
+  "label": "Apple M4 Pro GPU (MPS)",
+  "peak_memory_gib": null
+ },
+ {
+  "n": 136,
+  "grid_points_with_pml": 4251528,
+  "s_per_step": 0.13121421098709107,
+  "device": "mps",
+  "label": "Apple M4 Pro GPU (MPS)",
+  "peak_memory_gib": null
+ },
+ {
+  "n": 168,
+  "grid_points_with_pml": 7077888,
+  "s_per_step": 0.23317251205444336,
+  "device": "mps",
+  "label": "Apple M4 Pro GPU (MPS)",
+  "peak_memory_gib": null
+ },
+ {
+  "n": 200,
+  "grid_points_with_pml": 16777216,
+  "s_per_step": 0.5263156008720398,
+  "device": "mps",
+  "label": "Apple M4 Pro GPU (MPS)",
+  "peak_memory_gib": null
+ },
+ {
+  "n": 40,
+  "grid_points_with_pml": 262144,
+  "s_per_step": 0.029171957969665527,
+  "device": "cpu",
+  "label": "Apple M4 Pro CPU (PyTorch)",
+  "peak_memory_gib": null
+ },
+ {
+  "n": 104,
+  "grid_points_with_pml": 2097152,
+  "s_per_step": 0.18189412117004394,
+  "device": "cpu",
+  "label": "Apple M4 Pro CPU (PyTorch)",
+  "peak_memory_gib": null
+ },
+ {
+  "n": 136,
+  "grid_points_with_pml": 4251528,
+  "s_per_step": 0.2965655708312988,
+  "device": "cpu",
+  "label": "Apple M4 Pro CPU (PyTorch)",
+  "peak_memory_gib": null
+ },
+ {
+  "n": 40,
+  "grid_points_with_pml": 262144,
+  "s_per_step": 0.0042960882186889645,
+  "device": "cuda",
+  "label": "NVIDIA GeForce RTX 4090",
+  "peak_memory_gib": 0.04825115203857422
+ },
+ {
+  "n": 104,
+  "grid_points_with_pml": 2097152,
+  "s_per_step": 0.004561836719512939,
+  "device": "cuda",
+  "label": "NVIDIA GeForce RTX 4090",
+  "peak_memory_gib": 0.38819313049316406
+ },
+ {
+  "n": 120,
+  "grid_points_with_pml": 2985984,
+  "s_per_step": 0.0058440232276916505,
+  "device": "cuda",
+  "label": "NVIDIA GeForce RTX 4090",
+  "peak_memory_gib": 0.5547809600830078
+ },
+ {
+  "n": 136,
+  "grid_points_with_pml": 4251528,
+  "s_per_step": 0.008339838981628418,
+  "device": "cuda",
+  "label": "NVIDIA GeForce RTX 4090",
+  "peak_memory_gib": 0.7873897552490234
+ },
+ {
+  "n": 168,
+  "grid_points_with_pml": 7077888,
+  "s_per_step": 0.015326061248779298,
+  "device": "cuda",
+  "label": "NVIDIA GeForce RTX 4090",
+  "peak_memory_gib": 1.3210639953613281
+ },
+ {
+  "n": 200,
+  "grid_points_with_pml": 16777216,
+  "s_per_step": 0.06011151790618897,
+  "device": "cuda",
+  "label": "NVIDIA GeForce RTX 4090",
+  "peak_memory_gib": 3.0950212478637695
+ },
+ {
+  "n": 232,
+  "grid_points_with_pml": 16777216,
+  "s_per_step": 0.060234191417694094,
+  "device": "cuda",
+  "label": "NVIDIA GeForce RTX 4090",
+  "peak_memory_gib": 3.111994743347168
+ },
+ {
+  "n": 280,
+  "grid_points_with_pml": 34012224,
+  "s_per_step": 0.1392006778717041,
+  "device": "cuda",
+  "label": "NVIDIA GeForce RTX 4090",
+  "peak_memory_gib": 6.2999186515808105
+ }
+]
