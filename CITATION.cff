@@ -9,14 +9,6 @@ abstract: >-
 version: 0.1.0
 doi: 10.5281/zenodo.25148638
 date-released: 2026-12-13
-doi: "10.5281/zenodo.25148637"
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.25148637"
-    description: "All versions (concept DOI)"
-  - type: doi
-    value: "10.5281/zenodo.25148638"
-    description: "Version 0.1.0"
 license: LGPL-3.0-or-later
 repository-code: "https://github.com/pradosh-dash/pstd-elastic"
 url: "https://github.com/pradosh-dash/pstd-elastic"
@@ -41,12 +33,10 @@ preferred-citation:
   publisher:
     name: Zenodo
   year: 2026
-  doi: "10.5281/zenodo.25148637"
   url: "https://github.com/pradosh-dash/pstd-elastic"
   authors:
     - family-names: Dash
       given-names: Pradosh P.
-      orcid: "https://orcid.org/0000-0002-9290-6859"
       orcid: "https://orcid.org/0000-0002-9290-6859"
 references:
   - type: conference-paper

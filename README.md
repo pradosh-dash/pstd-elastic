@@ -9,7 +9,6 @@
 [![tests](https://github.com/pradosh-dash/pstd-elastic/actions/workflows/tests.yml/badge.svg)](https://github.com/pradosh-dash/pstd-elastic/actions/workflows/tests.yml)
 [![License: LGPL v3](https://img.shields.io/badge/License-LGPL_v3-blue.svg)](COPYING.LESSER)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25148637.svg)](https://doi.org/10.5281/zenodo.25148637)
 [![DOI](https://zenodo.org/badge/github/1494795043.svg)](https://doi.org/10.5281/zenodo.25148637)
 
 `pstd-elastic` simulates compressional and shear waves in heterogeneous solids and fluids on NVIDIA GPUs
@@ -189,9 +188,7 @@ If you use `pstd-elastic` in your work, please cite it:
 }
 ```
 
-The DOI above always points to the latest release; the DOI of a specific version is listed on
-[Zenodo](https://doi.org/10.5281/zenodo.25148637) (version 0.1.0: 10.5281/zenodo.25148638). GitHub's
-**Cite this repository** button (from [CITATION.cff](CITATION.cff)) gives the same entry in other
+GitHub's **Cite this repository** button (from [CITATION.cff](CITATION.cff)) gives the same entry in other
 formats. Because `pstd-elastic` implements the k-Wave elastic model, please also cite:
 
 > B. E. Treeby, J. Jaros, D. Rohrbach and B. T. Cox, "Modelling elastic wave propagation using the k-Wave
