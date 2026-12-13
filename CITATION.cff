@@ -22,6 +22,7 @@ keywords:
 authors:
   - family-names: Dash
     given-names: Pradosh P.
+    orcid: "https://orcid.org/0000-0002-9290-6859"
     affiliation: "George W. Woodruff School of Mechanical Engineering, Georgia Institute of Technology"
 preferred-citation:
   type: software
@@ -32,6 +33,7 @@ preferred-citation:
   authors:
     - family-names: Dash
       given-names: Pradosh P.
+      orcid: "https://orcid.org/0000-0002-9290-6859"
 references:
   - type: conference-paper
     title: "Modelling elastic wave propagation using the k-Wave MATLAB Toolbox"
