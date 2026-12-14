@@ -9,7 +9,7 @@
 [![tests](https://github.com/pradosh-dash/pstd-elastic/actions/workflows/tests.yml/badge.svg)](https://github.com/pradosh-dash/pstd-elastic/actions/workflows/tests.yml)
 [![License: LGPL v3](https://img.shields.io/badge/License-LGPL_v3-blue.svg)](COPYING.LESSER)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
-[![DOI](https://zenodo.org/badge/github/1494795043.svg)](https://doi.org/10.5281/zenodo.25148637)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25148637.svg)](https://doi.org/10.5281/zenodo.25148637)
 
 `pstd-elastic` simulates compressional and shear waves in heterogeneous solids and fluids on NVIDIA GPUs
 (CUDA), Apple silicon (MPS) or the CPU. It implements the numerical model of the
